@@ -1,0 +1,9 @@
+Uflex MD Ashok Chaturvedi is a visionary first generation entrepreneur and founder of the Uflex Group . The Group has interests in end to end flexible packaging solutions including biaxially oriented Packaging Films, chemicals, packaging machines, rotogravure printing cylinders and holography. He is the architect of the Group's vision and value-driven business strategy. Under his dynamic leadership the Group has evolved to become a globally present and recognized player in the flexible packaging industry.
+
+What started off with a tiny manufacturing unit in 1983 is today a Group with flourishing business ventures with turnover in excess of USD 1.0 bn and is already on the growth trajectory to position itself as the leading business conglomerate of India. In addition to plants in India the Group today has 9 green field plants in 5 countries outside India i.e. USA, Mexico, Poland, Egypt & Dubai and the products are sold in nearly 140 countries across the globe. 
+
+To his customers Ashok has three promises - the 3 Q's - Quality, Quantity & Quickness and leading by example he has imbibed this in the culture of the organization. He is a man of principles and virtues that truly reflect in the DNA of Uflex Group placing trust and respect; customer value creation; innovation; global perspective; speed in all directions and socio-environmental responsiveness at the helm.
+
+He is very passionate about the people’s pillar of business and holds a firm belief that it is this pillar that has been pivotal to the success of the Group till now and will lead the way forward. He is highly regarded for his constant emphasis on bettering the lives of people - be it employees, customers, business partners, shareholders or any other stakeholders - and responsiveness to change and continuous learning. He is a true philanthropist who wants to empower the vulnerable and underprivileged sections of the society.
+
+Read Source: http://www.uflexltd.com/cmd-Profile.php
